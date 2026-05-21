@@ -72,11 +72,9 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Currently
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vishalr7667
-&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/
-?username=vishalr7667&layout=compact&theme=tokyonight&hide_border=true" width="40%"/>
-</p>
+- 🔨 Building: New SaaS project (MERN Stack)
+- 📚 Learning: LLD & System Design
+- 💼 Open to: Full-time Startup roles (Remote/On-site)
+- 📬 Reach me: vishalrajput845866@gmail.com
